@@ -6,6 +6,8 @@ book:
   title: "Course Title"
   author: "Author Name"
   date: last-modified
+  sidebar:
+    collapse-level: 1
 
   chapters:
     - index.qmd
